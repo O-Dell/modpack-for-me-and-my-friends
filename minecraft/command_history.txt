@@ -1,0 +1,33 @@
+/neoforge mods
+/neoforge tps
+/supp
+/give
+/neoforge tps
+/enchant @s minecraft:looting 5
+/enchant @s minecraft:looting 3
+/give @s stone_sword
+/enchant @s minecraft:looting 3
+/effect give @s minecraft:saturation 600 255 true
+/effect give @s minecraft:resistance 600 5 true
+/time set 0t
+/neoforge tps
+/effect clear @s minecraft:resistance
+/neoforge tps
+/enchant @s minecraft:looting 0
+/kill @e[type=item,limit=1,sort=nearest]
+/give @s stone_sword
+/give @s bone 23
+/gamemode spectator
+/gamemode survival
+/give @s sophisticatedbackpacks:iron_backpack 2
+/effect give @s minecraft:resistance 1000 5 true
+/chunky continue
+/give @s raw_gold 612
+/clear @s raw_gold 421
+/give @s glass 6
+/recipe give @s *
+/give @s stone 7
+/give @s andesite 198
+/kill @e[type=item]
+/give @s create:zinc_block 9
+/effect give @s haste 200 5 true
